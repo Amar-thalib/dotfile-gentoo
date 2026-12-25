@@ -82,9 +82,6 @@ Reboot afterwards.
 
 ```bash
 git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k
-for plugin in Aloxaf/fzf-tab zsh-users/zsh-autosuggestions MichaelAquilina/zsh-you-should-use zsh-users/zsh-syntax-highlighting zsh-users/zsh-history-substring-search; do
-  git clone --depth=1 "https://github.com/$plugin.git" ~/dotfile-gentoo/.zsh/plugins/"${plugin##*/}"
-done
 git clone --depth=1 https://github.com/tmux-plugins/tpm.git ~/.tmux/plugins/tpm
 ```
 
