@@ -1,0 +1,82 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    display-drun: "Aplikasi";
+    display-run: "Perintah";
+    display-window: "Jendela";
+    drun-display-format: "{name}";
+    font: "monospace 10";
+}
+
+@theme "/dev/null"
+
+* {
+    bg: #1a1b26;
+    bg-alt: #24283b;
+    fg: #c0caf5;
+    fg-dim: #565f89;
+    accent: #7aa2f7;
+
+    background-color: @bg;
+    text-color: @fg;
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+}
+
+window {
+    width: 600px;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 0 0 10px 0;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    background-color: inherit;
+    text-color: @accent;
+    margin: 0 10px 0 0;
+}
+
+entry {
+    background-color: inherit;
+    placeholder: "Cari...";
+    placeholder-color: @fg-dim;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    fixed-height: false;
+    scrollbar: false;
+}
+
+element {
+    padding: 8px 10px;
+    border-radius: 6px;
+    spacing: 10px;
+}
+
+element selected {
+    background-color: @bg-alt;
+    text-color: @accent;
+}
+
+element-icon {
+    size: 20px;
+    background-color: inherit;
+}
+
+element-text {
+    background-color: inherit;
+    text-color: inherit;
+    vertical-align: 0.5;
+}

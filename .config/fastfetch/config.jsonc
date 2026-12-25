@@ -1,0 +1,26 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": { "type": "auto", "padding": { "right": 4 } },
+  "display": {
+    "separator": "",
+    "color": { "keys": "magenta", "title": "magenta", "separator": "magenta" },
+    "percent": { "type": ["bar"] },
+    "bar": { "char": { "elapsed": "■", "total": "·" }, "width": 18 }
+  },
+  "modules": [
+    { "type": "custom", "format": "╭─ gentoo@gentoo ─────────────────────────────╮" },
+    { "type": "os",       "key": "│\u001b[86G│\u001b[41G \uf17c  os     ",     "format": "{name}" },
+    { "type": "kernel",   "key": "│\u001b[86G│\u001b[41G \uf013  kernel ",     "format": "{release}" },
+    { "type": "packages", "key": "│\u001b[86G│\u001b[41G \uf187  pkgs   ",     "format": "{all}" },
+    { "type": "uptime",   "key": "│\u001b[86G│\u001b[41G \uf017  up     " },
+    { "type": "shell",    "key": "│\u001b[86G│\u001b[41G \uf120  shell  ",     "format": "{pretty-name} {version}" },
+    { "type": "wm",       "key": "│\u001b[86G│\u001b[41G \uf2d0  wm     ",     "format": "{pretty-name}" },
+    { "type": "terminal", "key": "│\u001b[86G│\u001b[41G \uf120  term   ",     "format": "{pretty-name}" },
+    { "type": "cpu",      "key": "│\u001b[86G│\u001b[41G \uf2db  cpu    ",     "format": "{name}" },
+    { "type": "gpu",      "key": "│\u001b[86G│\u001b[41G \uf108  gpu    ",     "format": "{name}" },
+    { "type": "memory",   "key": "│\u001b[86G│\u001b[41G \uf233  mem    ",     "format": "{percentage-bar}" },
+    { "type": "swap",     "key": "│\u001b[86G│\u001b[41G \uf0ec  swap   ",     "format": "{percentage-bar}" },
+    { "type": "disk", "folders": "/", "key": "│\u001b[86G│\u001b[41G \uf0a0  disk   ", "format": "{size-percentage-bar}" },
+    { "type": "custom", "format": "╰─────────────────────────────────────────────╯" }
+  ]
+}

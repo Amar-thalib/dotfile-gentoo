@@ -1,0 +1,2 @@
+net-misc/networkmanager ncurses wifi
+net-misc/networkmanager -modemmanager
