@@ -37,5 +37,6 @@ require('lazy').setup({
   },
 })
 
+require 'core.terminal' -- setelah lazy, supaya menimpa <C-\> dari vim-tmux-navigator
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et

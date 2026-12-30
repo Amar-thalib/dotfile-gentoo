@@ -1,5 +1,5 @@
 if command -v tmux >/dev/null 2>&1 && [[ -z "$TMUX" ]] && [[ -n "$WAYLAND_DISPLAY" ]]; then if [[ $(tmux ls 2>/dev/null | wc -l) -ge 4 ]]; then old=$(tmux ls -F '#{session_attached} #{session_created} #{session_name}' 2>/dev/null | awk '$1==0' | sort -k2n | head -1 | cut -d' ' -f3); [[ -n "$old" ]] && tmux kill-session -t "$old"; fi; exec tmux; fi
-(( $(tput cols 2>/dev/null || echo 0) >= 90 )) && command -v fastfetch >/dev/null && fastfetch
+[[ -z "$NVIM" ]] && (( $(tput cols 2>/dev/null || echo 0) >= 90 )) && command -v fastfetch >/dev/null && fastfetch
 # =========================================================
 # Powerlevel10k instant prompt (harus paling atas sebelum output apapun)
 # =========================================================
